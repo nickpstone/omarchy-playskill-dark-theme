@@ -1,0 +1,39 @@
+# PlaySkill Dark — deep velvety plum ground with PlaySkill luminous purple (#a866ff), pink (#ff4782), and cyan (#26d8f7).
+# Source: playskill-video-dev Studio UI & studio/play-skill.svg.
+mode = "dark"
+
+accent = "#a866ff"
+selection = "#351b63"
+muted = "#7e6ca3"
+
+splash_accent = "#26d8f7"
+icon_mark = "#a866ff"
+
+background = "#120a21"
+dark_background = "#0d0718"
+darker_background = "#080410"
+lighter_background = "#1e1236"
+
+foreground = "#f3effa"
+dark_foreground = "#9b8cb8"
+light_foreground = "#e4dcf5"
+bright_foreground = "#ffffff"
+
+hyprland_active_border = "rgba(ff4782ee) rgba(26d8f7ee) 45deg"
+hyprland_inactive_border = "rgba(351b6388)"
+
+red = "#ff4782"
+yellow = "#fbbf24"
+orange = "#ff964f"
+green = "#34d399"
+cyan = "#26d8f7"
+blue = "#6ea8ff"
+magenta = "#a866ff"
+brown = "#b8825a"
+
+bright_red = "#ff70a0"
+bright_yellow = "#fcd34d"
+bright_green = "#6ee7b7"
+bright_cyan = "#6be7ff"
+bright_blue = "#99c2ff"
+bright_magenta = "#c699ff"
